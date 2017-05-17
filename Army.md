@@ -1,5 +1,3 @@
-# About
-
 The army is an entity that represents the number of soldiers of a certain unit type, that a faction owns.
 
 # Data Structure
