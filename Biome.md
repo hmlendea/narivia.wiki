@@ -9,4 +9,4 @@ The Biome is an entity that represents the overall climate, flora and fauna of a
 * Description
   * The description of the biome (max. 300 characters)
 * Colour
-  * Representative colour of the biome
+  * Representative RGB colour of the biome
