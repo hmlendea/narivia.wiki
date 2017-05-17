@@ -4,7 +4,7 @@ The Army is an entity that represents the number of soldiers of a certain unit t
 
 * **Id** _(String)_
   * Unique identifier of the army
-  * It's value is always the concatenation of the faction and unit identifiers, separated by a colon (":")
+  * It's value is the concatenation of the faction and unit identifiers, separated by a colon (":")
   * It can contain a minimum of 7 characters, and a maximum of 81
 * **FactionId** _(String)_
   * The identifier of the faction that owns the army
