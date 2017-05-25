@@ -5,6 +5,18 @@ They can contain multiple [[holdings|Holding]], such as [[fortresses|Holding#for
 
 [[Religion]] and [[culture|Culture]] spread happens on the region level.
 
+# Types
+
+## Province
+
+Provinces are regular regions with no special traits or bonuses.
+
+## Capital
+
+Capitals are special regions that function as the seat of government of their faction if they are sovereign, or as regular provinces if they are occupied.
+
+Capital regions benefit from elevated bonuses, no matter the state of the region.
+
 # Data Structure
 
 * **Id** _(String)_
@@ -22,7 +34,8 @@ They can contain multiple [[holdings|Holding]], such as [[fortresses|Holding#for
 * **Type** _(Enumeration)_
   * The [[type|Region#types]] of the region
 * **State** _(Enumeration)_
-  * The [[state|Region#states]] of the region
+  * The state of the region
+  * Can be either Sovereign or Occupied
 * **ResourceId** _(String)_
   * Unique identifier of the [[resource|Resource]] present in the region
   * It can contain a minimum of 3 characters, and a maximum of 40
