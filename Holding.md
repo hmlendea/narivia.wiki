@@ -55,4 +55,4 @@ The ports are economy-oriented holdings.
   * It can contain a minimum of 3 characters, and a maximum of 300
 * **Type** _(Enumeration)_
   * The type of the holding
-  * It can be either [[Fortress|Holding#Fortress]], [[City|Holding#City]], [[Temple|Holding#Temple]], [[Fort|Holding#Temple]]
+  * It can be either [[Fortress|Holding#gortress]], [[City|Holding#vity]], [[Temple|Holding#temple]], [[Port|Holding#Port]]
