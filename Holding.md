@@ -1,5 +1,47 @@
 Each [[Region]] is comprised of one or more **holdings**, and are the main source of troops and income.
 
+# Types
+
+## Fortress
+
+The fortresses are military-oriented holdings.
+
+| Defence | Recruitment | Economy |
+| ------- | ----------- | ------- |
+| High    | High        | Low     |
+
+## City
+
+The cities are economy-oriented holdings.
+
+| Defence | Recruitment | Economy |
+| ------- | ----------- | ------- |
+| Low     | Low         | High    |
+
+## Temple
+
+The temples are economy-oriented holdings.
+
+| Defence | Recruitment | Economy |
+| ------- | ----------- | ------- |
+| Medium  | Medium      | Medium  |
+
+## Village
+
+The villages are recruitment-oriented holdings.
+
+| Defence | Recruitment | Economy |
+| ------- | ----------- | ------- |
+| Low     | High        | Medium  |
+
+## Port
+
+The ports are economy-oriented holdings.
+
+| Defence | Recruitment | Economy |
+| ------- | ----------- | ------- |
+| None    | None        | High    |
+
 # Data Structure
 
 * **Id** _(String)_
