@@ -1,1 +1,10 @@
-Welcome to the Narivia wiki!
+* Entities
+  * [[Army]]
+  * [[Biome]]
+  * [[Border]]
+  * [[Culture]]
+  * [[Faction]]
+  * [[Holding]]
+  * [[Region]]
+  * [[Resource]]
+  * [[Unit]]
