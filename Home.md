@@ -6,5 +6,6 @@
   * [[Faction]]
   * [[Holding]]
   * [[Region]]
+  * [[Religion]]
   * [[Resource]]
   * [[Unit]]
