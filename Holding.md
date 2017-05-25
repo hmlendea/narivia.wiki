@@ -1,4 +1,4 @@
-Each [[Region]] is comprised of one or more **holdings**, and are the main source of troops and income.
+Each [[Region]] is comprised of one or more **holdings**, which are the main source of troops and income.
 
 # Types
 
