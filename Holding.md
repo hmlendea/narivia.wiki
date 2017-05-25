@@ -57,5 +57,5 @@ The ports are economy-oriented holdings.
   * The type of the holding
   * It can be either [[Fortress|Holding#gortress]], [[City|Holding#vity]], [[Temple|Holding#temple]], [[Port|Holding#Port]]
 * **RegionId** _(String)_
-  * Unique identifier of the region to which this holding belongs to
+  * Unique identifier of the [[region|Region]] to which this holding belongs to
   * It can contain a minimum of 3 characters, and a maximum of 40
