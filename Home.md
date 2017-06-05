@@ -7,5 +7,6 @@
   * [[Holding]]
   * [[Region]]
   * [[Religion]]
+  * [[Relation]]
   * [[Resource]]
   * [[Unit]]
