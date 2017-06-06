@@ -2,9 +2,13 @@ Each [[Region]] is comprised of one or more **holdings**, which are the main sou
 
 # Types
 
-## Fortress
+## Empty land
 
-The fortresses are military-oriented holdings.
+The empty lands are lands where a proper holding does not exist. They can be upgraded to any type of holding, this being the only way to build new holdings.
+
+## Castle
+
+The castles are military-oriented holdings.
 
 | Defence | Recruitment | Economy |
 | ------- | ----------- | ------- |
@@ -25,22 +29,6 @@ The temples are economy-oriented holdings.
 | Defence | Recruitment | Economy |
 | ------- | ----------- | ------- |
 | Medium  | Medium      | Medium  |
-
-## Village
-
-The villages are recruitment-oriented holdings.
-
-| Defence | Recruitment | Economy |
-| ------- | ----------- | ------- |
-| Low     | High        | Medium  |
-
-## Port
-
-The ports are economy-oriented holdings.
-
-| Defence | Recruitment | Economy |
-| ------- | ----------- | ------- |
-| None    | None        | High    |
 
 # Data Structure
 
